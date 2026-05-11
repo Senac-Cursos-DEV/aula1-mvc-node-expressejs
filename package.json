@@ -1,0 +1,22 @@
+{
+  "name": "livraria",
+  "version": "1.0.0",
+  "description": "Para utilizar o node com o express é necessario que seja criado o repositório utilizando o comando: > npm init -y Depois da criação do repositório, faz necessário o uso do express via dependencias do node: > npm i express ejs #npm install express ejs",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:dev": "nodemon ./src/index.mjs",
+    "start": "node ./src/index.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "ejs": "^5.0.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
